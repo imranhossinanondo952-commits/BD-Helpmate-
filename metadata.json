@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Service & Finance Planner",
+  "description": "A comprehensive mobile design mockup and fully-interactive application featuring personal finance tracking, emergency directories, blood donor matches, task routines, and goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
